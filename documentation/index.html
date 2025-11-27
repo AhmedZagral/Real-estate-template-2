@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Properties - Documentation</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Documentation Styles -->
+    <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+    
+    <!-- Sidebar Navigation -->
+    <aside class="docs-sidebar" id="docsSidebar">
+        <div class="sidebar-header">
+            <h2>Documentation</h2>
+            <button class="sidebar-close" id="sidebarClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#introduction" class="active">Introduction</a></li>
+                <li><a href="#installation">Installation</a></li>
+                <li><a href="#file-structure">File Structure</a></li>
+                <li><a href="#customization">Customization</a></li>
+                <li><a href="#contact-form">Contact Form Setup</a></li>
+                <li><a href="#images">Working with Images</a></li>
+                <li><a href="#colors">Color Customization</a></li>
+                <li><a href="#browser-support">Browser Support</a></li>
+                <li><a href="#credits">Credits & Resources</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main class="docs-content">
+        <div class="docs-container">
+            
+            <!-- Introduction Section -->
+            <section id="introduction" class="docs-section">
+                <h1>Prestige Properties Documentation</h1>
+                <p class="lead">Thank you for purchasing Prestige Properties - a premium luxury real estate HTML template. This documentation will guide you through installation, customization, and implementation.</p>
+                
+                <div class="info-box">
+                    <i class="fas fa-info-circle"></i>
+                    <div>
+                        <h4>Template Version: 1.0</h4>
+                        <p>Last Updated: November 27, 2025</p>
+                    </div>
+                </div>
+                
+                <h2>Template Features</h2>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Pure HTML5, CSS3, and Vanilla JavaScript (ES6+)</li>
+                    <li><i class="fas fa-check"></i> No frameworks or dependencies required</li>
+                    <li><i class="fas fa-check"></i> Fully responsive design (mobile, tablet, desktop)</li>
+                    <li><i class="fas fa-check"></i> Advanced property filtering with multi-criteria search</li>
+                    <li><i class="fas fa-check"></i> Blog with category filtering and search functionality</li>
+                    <li><i class="fas fa-check"></i> Smooth CSS animations and transitions</li>
+                    <li><i class="fas fa-check"></i> Intersection Observer API for scroll animations</li>
+                    <li><i class="fas fa-check"></i> Hero slider with auto-play functionality</li>
+                    <li><i class="fas fa-check"></i> Elegant parallax sections</li>
+                    <li><i class="fas fa-check"></i> SEO-friendly structure</li>
+                    <li><i class="fas fa-check"></i> Clean, well-commented code</li>
+                    <li><i class="fas fa-check"></i> Easy to customize</li>
+                </ul>
+            </section>
+
+            <!-- Installation Section -->
+            <section id="installation" class="docs-section">
+                <h1>Installation</h1>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">1</span> Extract the Template</h3>
+                    <p>Unzip the downloaded file to reveal the template structure.</p>
+                </div>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">2</span> Upload to Your Server</h3>
+                    <p>Upload all files to your web server using FTP or your hosting control panel's file manager.</p>
+                </div>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">3</span> Open in Browser</h3>
+                    <p>Navigate to <code>yourdomain.com/index.html</code> to view your website.</p>
+                </div>
+                
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h4>Important Note</h4>
+                        <p>This template uses pure HTML/CSS/JavaScript with no build process required. Simply upload and use!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- File Structure Section -->
+            <section id="file-structure" class="docs-section">
+                <h1>File Structure</h1>
+                <p>Understanding the template's file organization:</p>
+                
+                <div class="code-block">
+<pre>
+prestige-properties/
+│
+├── main-files/
+│   ├── index.html              (Home page)
+│   ├── listings.html           (Property listings with advanced filter)
+│   ├── about.html              (About page)
+│   ├── contact.html            (Contact page with form)
+│   ├── blog.html               (Blog listing page)
+│   └── blog-single.html        (Blog post template)
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css           (Main stylesheet)
+│   │   ├── responsive.css      (Responsive styles)
+│   │   └── vendor/             (Third-party CSS - empty by default)
+│   │
+│   ├── js/
+│   │   ├── main.js             (All JavaScript functionality)
+│   │   └── vendor/             (Third-party JS - empty by default)
+│   │
+│   ├── images/                 (Your images go here)
+│   └── fonts/                  (Custom fonts - empty, uses Google Fonts)
+│
+└── documentation/
+    ├── index.html              (This documentation)
+    ├── assets/
+    │   ├── css/
+    │   │   └── docs.css
+    │   ├── js/
+    │   │   └── docs.js
+    │   └── images/
+</pre>
+                </div>
+            </section>
+
+            <!-- Customization Section -->
+            <section id="customization" class="docs-section">
+                <h1>Customization Guide</h1>
+                
+                <h2>Editing Content</h2>
+                <p>All content is in standard HTML files. Simply open any HTML file in your text editor and modify the text, images, or structure as needed.</p>
+                
+                <h3>Changing Text Content</h3>
+                <div class="code-block">
+<pre>
+&lt;!-- Find the section you want to edit --&gt;
+&lt;h1 class="page-title"&gt;Your Custom Title&lt;/h1&gt;
+&lt;p class="page-subtitle"&gt;Your custom subtitle text&lt;/p&gt;
+</pre>
+                </div>
+                
+                <h3>Adding New Pages</h3>
+                <ol>
+                    <li>Duplicate an existing HTML file (e.g., <code>about.html</code>)</li>
+                    <li>Rename it to your desired page name</li>
+                    <li>Update the content within the file</li>
+                    <li>Add navigation links in the menu</li>
+                </ol>
+                
+                <h3>Modifying the Navigation</h3>
+                <p>Edit the navigation menu in each HTML file:</p>
+                <div class="code-block">
+<pre>
+&lt;ul class="nav-menu" id="navMenu"&gt;
+    &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="listings.html"&gt;Listings&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="blog.html"&gt;Blog&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+    &lt;!-- Add your new page here --&gt;
+&lt;/ul&gt;
+</pre>
+                </div>
+            </section>
+
+            <!-- Contact Form Section -->
+            <section id="contact-form" class="docs-section">
+                <h1>Contact Form Setup</h1>
+                
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h4>Important: Form Requires Server-Side Processing</h4>
+                        <p>The contact form is currently static HTML. To receive emails, you must implement server-side processing or use a third-party service.</p>
+                    </div>
+                </div>
+                
+                <h2>Method 1: PHP Email Script (Recommended)</h2>
+                <p>Create a file named <code>send-email.php</code> in your root directory:</p>
+                
+                <div class="code-block">
+<pre>
+&lt;?php
+// send-email.php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    // Sanitize input
+    $firstName = htmlspecialchars($_POST['firstName']);
+    $lastName = htmlspecialchars($_POST['lastName']);
+    $email = filter_var($_POST['email'], FILTER_SANITIZE_EMAIL);
+    $phone = htmlspecialchars($_POST['phone']);
+    $inquiryType = htmlspecialchars($_POST['inquiryType']);
+    $message = htmlspecialchars($_POST['message']);
+    
+    // Validate email
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        die("Invalid email format");
+    }
+    
+    // Email configuration
+    $to = "your-email@yourdomain.com"; // Change this to your email
+    $subject = "New Inquiry from $firstName $lastName - $inquiryType";
+    $headers = "From: $email\r\n";
+    $headers .= "Reply-To: $email\r\n";
+    $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
+    
+    // Email body
+    $emailBody = "
+        &lt;html&gt;
+        &lt;body&gt;
+            &lt;h2&gt;New Contact Form Submission&lt;/h2&gt;
+            &lt;p&gt;&lt;strong&gt;Name:&lt;/strong&gt; $firstName $lastName&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Email:&lt;/strong&gt; $email&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Phone:&lt;/strong&gt; $phone&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Inquiry Type:&lt;/strong&gt; $inquiryType&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Message:&lt;/strong&gt;&lt;/p&gt;
+            &lt;p&gt;$message&lt;/p&gt;
+        &lt;/body&gt;
+        &lt;/html&gt;
+    ";
+    
+    // Send email
+    if (mail($to, $subject, $emailBody, $headers)) {
+        echo json_encode(['success' => true, 'message' => 'Email sent successfully']);
+    } else {
+        echo json_encode(['success' => false, 'message' => 'Failed to send email']);
+    }
+}
+?&gt;
+</pre>
+                </div>
+                
+                <p>Then update the form action in <code>contact.html</code>:</p>
+                <div class="code-block">
+<pre>
+&lt;form class="luxury-contact-form" id="contactForm" action="send-email.php" method="POST"&gt;
+</pre>
+                </div>
+                
+                <h2>Method 2: Formspree (No Server Required)</h2>
+                <ol>
+                    <li>Go to <a href="https://formspree.io" target="_blank">Formspree.io</a> and create a free account</li>
+                    <li>Create a new form and get your unique form endpoint</li>
+                    <li>Update the form in <code>contact.html</code>:</li>
+                </ol>
+                
+                <div class="code-block">
+<pre>
+&lt;form class="luxury-contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"&gt;
+</pre>
+                </div>
+                
+                <h2>Method 3: Netlify Forms (For Netlify Hosting)</h2>
+                <p>If hosting on Netlify, simply add the <code>netlify</code> attribute:</p>
+                <div class="code-block">
+<pre>
+&lt;form class="luxury-contact-form" name="contact" method="POST" data-netlify="true"&gt;
+</pre>
+                </div>
+                
+                <div class="success-box">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h4>Testing Your Form</h4>
+                        <p>After implementing any method above, test the form thoroughly to ensure emails are delivered correctly.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Images Section -->
+            <section id="images" class="docs-section">
+                <h1>Working with Images</h1>
+                
+                <h2>Replacing Placeholder Images</h2>
+                <p>The template currently uses placeholder images from Unsplash. To use your own images:</p>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">1</span> Prepare Your Images</h3>
+                    <p>Optimize images for web use. Recommended formats:</p>
+                    <ul>
+                        <li><strong>JPG</strong> for photos (compress to 80-90% quality)</li>
+                        <li><strong>PNG</strong> for graphics with transparency</li>
+                        <li><strong>WebP</strong> for modern browsers (best compression)</li>
+                    </ul>
+                </div>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">2</span> Upload to assets/images/</h3>
+                    <p>Place all images in the <code>assets/images/</code> directory.</p>
+                </div>
+                
+                <div class="step-box">
+                    <h3><span class="step-number">3</span> Update Image Paths</h3>
+                    <p>Find and replace the placeholder URLs with your local images:</p>
+                </div>
+                
+                <div class="code-block">
+<pre>
+&lt;!-- Before (Placeholder) --&gt;
+&lt;img src="https://images.unsplash.com/photo-123...?w=800&q=80" alt="Property"&gt;
+
+&lt;!-- After (Your Image) --&gt;
+&lt;img src="assets/images/property-1.jpg" alt="Property"&gt;
+</pre>
+                </div>
+                
+                <h2>Recommended Image Sizes</h2>
+                <table class="docs-table">
+                    <thead>
+                        <tr>
+                            <th>Usage</th>
+                            <th>Recommended Size</th>
+                            <th>Aspect Ratio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hero Slider</td>
+                            <td>1920 x 1080px</td>
+                            <td>16:9</td>
+                        </tr>
+                        <tr>
+                            <td>Property Listings</td>
+                            <td>800 x 600px</td>
+                            <td>4:3</td>
+                        </tr>
+                        <tr>
+                            <td>Blog Featured Images</td>
+                            <td>800 x 500px</td>
+                            <td>16:10</td>
+                        </tr>
+                        <tr>
+                            <td>Team/Agent Photos</td>
+                            <td>600 x 800px</td>
+                            <td>3:4</td>
+                        </tr>
+                        <tr>
+                            <td>Neighborhood Images</td>
+                            <td>800 x 600px</td>
+                            <td>4:3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Colors Section -->
+            <section id="colors" class="docs-section">
+                <h1>Color Customization</h1>
+                
+                <p>The template uses CSS custom properties (variables) for easy color customization. All color values are defined at the top of <code>assets/css/style.css</code>:</p>
+                
+                <div class="code-block">
+<pre>
+:root {
+    /* Color Palette */
+    --primary-gold: #d4af37;
+    --dark-gold: #b8941f;
+    --light-gold: #f0e68c;
+    --deep-charcoal: #1a1a1a;
+    --medium-gray: #2d2d2d;
+    --light-gray: #f5f5f5;
+    --white: #ffffff;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --border-color: #e0e0e0;
+}
+</pre>
+                </div>
+                
+                <h2>Changing the Primary Color</h2>
+                <p>To change the gold accent color to another color (e.g., blue):</p>
+                
+                <div class="code-block">
+<pre>
+:root {
+    --primary-gold: #2C5F9E;      /* Replace with your color */
+    --dark-gold: #1E4575;         /* Darker shade */
+    --light-gold: #5A8FC9;        /* Lighter shade */
+}
+</pre>
+                </div>
+                
+                <div class="success-box">
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <h4>Pro Tip</h4>
+                        <p>Use a color palette generator like <a href="https://coolors.co" target="_blank">Coolors.co</a> to create harmonious color schemes.</p>
+                    </div>
+                </div>
+                
+                <h2>Current Color Scheme</h2>
+                <div class="color-palette">
+                    <div class="color-swatch" style="background: #d4af37;">
+                        <span>Primary Gold</span>
+                        <code>#d4af37</code>
+                    </div>
+                    <div class="color-swatch" style="background: #1a1a1a;">
+                        <span>Deep Charcoal</span>
+                        <code>#1a1a1a</code>
+                    </div>
+                    <div class="color-swatch" style="background: #f5f5f5; color: #333;">
+                        <span>Light Gray</span>
+                        <code>#f5f5f5</code>
+                    </div>
+                    <div class="color-swatch" style="background: #ffffff; color: #333; border: 1px solid #e0e0e0;">
+                        <span>White</span>
+                        <code>#ffffff</code>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Browser Support Section -->
+            <section id="browser-support" class="docs-section">
+                <h1>Browser Support</h1>
+                
+                <p>This template is built with modern web standards and supports all current browsers:</p>
+                
+                <div class="browser-grid">
+                    <div class="browser-item">
+                        <i class="fab fa-chrome"></i>
+                        <h4>Chrome</h4>
+                        <p>Latest 2 versions</p>
+                    </div>
+                    <div class="browser-item">
+                        <i class="fab fa-firefox"></i>
+                        <h4>Firefox</h4>
+                        <p>Latest 2 versions</p>
+                    </div>
+                    <div class="browser-item">
+                        <i class="fab fa-safari"></i>
+                        <h4>Safari</h4>
+                        <p>Latest 2 versions</p>
+                    </div>
+                    <div class="browser-item">
+                        <i class="fab fa-edge"></i>
+                        <h4>Edge</h4>
+                        <p>Latest 2 versions</p>
+                    </div>
+                </div>
+                
+                <div class="warning-box">
+                    <i class="fas fa-info-circle"></i>
+                    <div>
+                        <h4>Internet Explorer Not Supported</h4>
+                        <p>This template does not support Internet Explorer. It uses modern JavaScript (ES6+) and CSS features not available in IE.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Credits Section -->
+            <section id="credits" class="docs-section">
+                <h1>Credits & Resources</h1>
+                
+                <h2>Third-Party Resources Used</h2>
+                <ul class="credits-list">
+                    <li>
+                        <strong>Google Fonts</strong>
+                        <p>Playfair Display & Montserrat</p>
+                        <a href="https://fonts.google.com" target="_blank">fonts.google.com</a>
+                    </li>
+                    <li>
+                        <strong>Font Awesome</strong>
+                        <p>Icon library (v6.4.0)</p>
+                        <a href="https://fontawesome.com" target="_blank">fontawesome.com</a>
+                    </li>
+                    <li>
+                        <strong>Unsplash</strong>
+                        <p>Placeholder images</p>
+                        <a href="https://unsplash.com" target="_blank">unsplash.com</a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Support Section -->
+            <section id="support" class="docs-section">
+                <h1>Support</h1>
+                
+                <div class="success-box">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <h4>Thank You!</h4>
+                        <p>Thank you for purchasing Prestige Properties. We hope you enjoy using this template!</p>
+                    </div>
+                </div>
+                
+                <h2>Getting Help</h2>
+                <p>If you need assistance with this template:</p>
+                
+                <ol>
+                    <li><strong>Check this documentation</strong> - Most questions are answered here</li>
+                    <li><strong>Review the code comments</strong> - The template includes detailed inline comments</li>
+                    <li><strong>Contact support</strong> - Reach out through your purchase platform</li>
+                </ol>
+                
+                <h2>Before Contacting Support</h2>
+                <ul>
+                    <li>Clearly describe the issue you're experiencing</li>
+                    <li>Include your browser and version</li>
+                    <li>Provide a URL if the site is live</li>
+                    <li>Share any error messages or console logs</li>
+                </ul>
+                
+                <div class="info-box">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Response Time</h4>
+                        <p>We aim to respond to all support requests within 24-48 hours (business days).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="docs-footer">
+                <p>&copy; 2025 Prestige Properties Template. All rights reserved.</p>
+                <p>Documentation v1.0 - Last updated: November 27, 2025</p>
+            </footer>
+            
+        </div>
+    </main>
+
+    <!-- Documentation JavaScript -->
+    <script src="assets/js/docs.js"></script>
+</body>
+</html>

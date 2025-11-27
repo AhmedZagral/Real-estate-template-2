@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover luxury properties with our exclusive real estate services. High-end homes, penthouses, and estates for discerning buyers.">
+    <title>Prestige Properties - Luxury Real Estate Agency</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Styles -->
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                        <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="contact.html#contact-form" class="btn btn-primary">Schedule Viewing</a>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="heroSlider">
+        <div class="slider-container">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="container">
+                        <h1 class="slide-title" data-animation="fadeInUp">Your Dream Estate Awaits</h1>
+                        <p class="slide-subtitle" data-animation="fadeInUp" data-delay="200">Discover exceptional luxury properties in prime locations</p>
+                        <div class="slide-buttons" data-animation="fadeInUp" data-delay="400">
+                            <a href="listings.html" class="btn btn-primary">Explore Listings</a>
+                            <a href="contact.html#contact-form" class="btn btn-outline">Get Free Valuation</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="container">
+                        <h1 class="slide-title" data-animation="fadeInUp">Architectural Masterpieces</h1>
+                        <p class="slide-subtitle" data-animation="fadeInUp" data-delay="200">Exquisite designs meet unparalleled luxury</p>
+                        <div class="slide-buttons" data-animation="fadeInUp" data-delay="400">
+                            <a href="listings.html" class="btn btn-primary">View Properties</a>
+                            <a href="about.html" class="btn btn-outline">Our Story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="container">
+                        <h1 class="slide-title" data-animation="fadeInUp">Investment Excellence</h1>
+                        <p class="slide-subtitle" data-animation="fadeInUp" data-delay="200">Premier properties for sophisticated investors</p>
+                        <div class="slide-buttons" data-animation="fadeInUp" data-delay="400">
+                            <a href="contact.html" class="btn btn-primary">Speak with Expert</a>
+                            <a href="listings.html" class="btn btn-outline">Investment Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="slider-nav prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-nav next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+        
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- Quick Search -->
+    <section class="quick-search">
+        <div class="container">
+            <div class="search-box">
+                <form class="search-form">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search by location, property type...">
+                    </div>
+                    <div class="search-field">
+                        <select>
+                            <option>Property Type</option>
+                            <option>Villa</option>
+                            <option>Penthouse</option>
+                            <option>Estate</option>
+                            <option>Mansion</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <select>
+                            <option>Price Range</option>
+                            <option>$500K - $1M</option>
+                            <option>$1M - $2M</option>
+                            <option>$2M - $5M</option>
+                            <option>$5M+</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Search</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="featured-listings section-padding" id="featuredListings">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Handpicked Selection</span>
+                <h2 class="section-title">Featured Luxury Properties</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="filter-tabs reveal" data-delay="200">
+                <button class="filter-btn active" data-filter="all">All Properties</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+                <button class="filter-btn" data-filter="penthouse">Penthouses</button>
+                <button class="filter-btn" data-filter="estate">Estates</button>
+                <button class="filter-btn" data-filter="mansion">Mansions</button>
+            </div>
+            
+            <div class="listings-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card reveal" data-category="villa" data-delay="100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" alt="Modern Villa">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$2,850,000</div>
+                        <h3 class="property-title">Contemporary Hillside Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Beverly Hills, California</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 6,500 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 2 -->
+                <div class="property-card reveal" data-category="penthouse" data-delay="200">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Luxury Penthouse">
+                        <div class="property-badge new">New</div>
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$4,200,000</div>
+                        <h3 class="property-title">Skyline Luxury Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Manhattan, New York</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 5,200 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 3 -->
+                <div class="property-card reveal" data-category="estate" data-delay="300">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Waterfront Estate">
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$7,950,000</div>
+                        <h3 class="property-title">Oceanfront Private Estate</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Malibu, California</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 7 Beds</span>
+                            <span><i class="fas fa-bath"></i> 8 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 12,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 4 -->
+                <div class="property-card reveal" data-category="mansion" data-delay="100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Georgian Mansion">
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$5,600,000</div>
+                        <h3 class="property-title">Grand Georgian Mansion</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Greenwich, Connecticut</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
+                            <span><i class="fas fa-bath"></i> 7 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 9,800 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 5 -->
+                <div class="property-card reveal" data-category="villa" data-delay="200">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Mediterranean Villa">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$3,450,000</div>
+                        <h3 class="property-title">Mediterranean Paradise Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Palm Beach, Florida</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 7,200 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 6 -->
+                <div class="property-card reveal" data-category="penthouse" data-delay="300">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80" alt="Downtown Penthouse">
+                        <div class="property-badge new">New</div>
+                        <div class="property-overlay">
+                            <a href="listings.html" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$3,900,000</div>
+                        <h3 class="property-title">Downtown Executive Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Miami, Florida</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 4,800 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center reveal" data-delay="400">
+                <a href="listings.html" class="btn btn-outline">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agent/Team Section -->
+    <section class="team-section section-padding bg-light" id="team">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Meet Our Experts</span>
+                <h2 class="section-title">Elite Real Estate Professionals</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Our award-winning team brings decades of combined experience in luxury real estate, ensuring exceptional service for every client.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Agent 1 -->
+                <div class="agent-card reveal" data-delay="100">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80" alt="Michael Harrison">
+                        <div class="agent-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="agent-content">
+                        <h3 class="agent-name">Michael Harrison</h3>
+                        <p class="agent-title">Founder & CEO</p>
+                        <p class="agent-bio">25+ years crafting exceptional real estate experiences for high-net-worth individuals.</p>
+                        <div class="agent-stats">
+                            <div class="stat">
+                                <span class="stat-number">$850M+</span>
+                                <span class="stat-label">Sales Volume</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">300+</span>
+                                <span class="stat-label">Properties Sold</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Agent 2 -->
+                <div class="agent-card reveal" data-delay="200">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" alt="Victoria Sterling">
+                        <div class="agent-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="agent-content">
+                        <h3 class="agent-name">Victoria Sterling</h3>
+                        <p class="agent-title">Senior Luxury Agent</p>
+                        <p class="agent-bio">Specializing in waterfront estates and architectural masterpieces.</p>
+                        <div class="agent-stats">
+                            <div class="stat">
+                                <span class="stat-number">$620M+</span>
+                                <span class="stat-label">Sales Volume</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">215+</span>
+                                <span class="stat-label">Properties Sold</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Agent 3 -->
+                <div class="agent-card reveal" data-delay="300">
+                    <div class="agent-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Alexander Chen">
+                        <div class="agent-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="agent-content">
+                        <h3 class="agent-name">Alexander Chen</h3>
+                        <p class="agent-title">Investment Specialist</p>
+                        <p class="agent-bio">Expert in luxury investment properties and portfolio diversification.</p>
+                        <div class="agent-stats">
+                            <div class="stat">
+                                <span class="stat-number">$540M+</span>
+                                <span class="stat-label">Sales Volume</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">180+</span>
+                                <span class="stat-label">Properties Sold</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding parallax" id="testimonials" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1920&q=80');">
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal light">
+                <span class="section-subtitle">Client Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card reveal" data-delay="100">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Working with Prestige Properties was an absolute pleasure. Michael's expertise and attention to detail made finding our dream oceanfront estate effortless. The level of service exceeded all expectations."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Client">
+                            <div class="author-info">
+                                <h4 class="author-name">Sarah Richardson</h4>
+                                <p class="author-title">CEO, Tech Ventures Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card reveal" data-delay="200">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Victoria helped us navigate the competitive Manhattan market with grace and professionalism. Her negotiation skills secured us an incredible penthouse at an exceptional value."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Client">
+                            <div class="author-info">
+                                <h4 class="author-name">James Patterson</h4>
+                                <p class="author-title">Investment Banker</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card reveal" data-delay="300">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Alexander's investment insights were invaluable. He identified properties with exceptional appreciation potential and guided us through every step of the acquisition process."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="Client">
+                            <div class="author-info">
+                                <h4 class="author-name">Emily Martinez</h4>
+                                <p class="author-title">Private Equity Partner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Guides -->
+    <section class="neighborhoods-section section-padding" id="neighborhoods">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Explore Prime Locations</span>
+                <h2 class="section-title">Neighborhood Guides</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Discover the most sought-after neighborhoods for luxury living</p>
+            </div>
+            
+            <div class="neighborhoods-grid">
+                <!-- Neighborhood 1 -->
+                <div class="neighborhood-card reveal" data-delay="100">
+                    <div class="neighborhood-image">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80" alt="Beverly Hills">
+                        <div class="neighborhood-overlay">
+                            <h3 class="neighborhood-name">Beverly Hills</h3>
+                            <p class="neighborhood-count">47 Properties</p>
+                            <a href="listings.html" class="neighborhood-link">Explore Area <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Neighborhood 2 -->
+                <div class="neighborhood-card reveal" data-delay="200">
+                    <div class="neighborhood-image">
+                        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=800&q=80" alt="Manhattan">
+                        <div class="neighborhood-overlay">
+                            <h3 class="neighborhood-name">Manhattan</h3>
+                            <p class="neighborhood-count">62 Properties</p>
+                            <a href="listings.html" class="neighborhood-link">Explore Area <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Neighborhood 3 -->
+                <div class="neighborhood-card reveal" data-delay="300">
+                    <div class="neighborhood-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Malibu">
+                        <div class="neighborhood-overlay">
+                            <h3 class="neighborhood-name">Malibu</h3>
+                            <p class="neighborhood-count">34 Properties</p>
+                            <a href="listings.html" class="neighborhood-link">Explore Area <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Neighborhood 4 -->
+                <div class="neighborhood-card reveal" data-delay="400">
+                    <div class="neighborhood-image">
+                        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80" alt="Miami Beach">
+                        <div class="neighborhood-overlay">
+                            <h3 class="neighborhood-name">Miami Beach</h3>
+                            <p class="neighborhood-count">55 Properties</p>
+                            <a href="listings.html" class="neighborhood-link">Explore Area <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-padding" id="cta">
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-text">
+                    <h2 class="cta-title">Get Your Free Property Valuation</h2>
+                    <p class="cta-description">Discover the true market value of your luxury property with our expert analysis. No obligation, completely confidential.</p>
+                </div>
+                <div class="cta-button">
+                    <a href="contact.html#contact-form" class="btn btn-primary btn-large">Schedule Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1 -->
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                            <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                        </div>
+                        <p class="footer-description">Your trusted partner in luxury real estate. Connecting discerning buyers with exceptional properties since 1995.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 2 -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Luxury Listings</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="blog.html">Market Insights</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 3 -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">Property Types</h3>
+                        <ul class="footer-links">
+                            <li><a href="listings.html">Luxury Villas</a></li>
+                            <li><a href="listings.html">Penthouses</a></li>
+                            <li><a href="listings.html">Private Estates</a></li>
+                            <li><a href="listings.html">Mansions</a></li>
+                            <li><a href="listings.html">Waterfront Properties</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 4 -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, Beverly Hills, CA 90210</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> info@prestigeproperties.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Sat: 9AM - 7PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2025 Prestige Properties. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

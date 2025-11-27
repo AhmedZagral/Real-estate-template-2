@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the latest luxury real estate market insights, investment tips, and property trends from Prestige Properties experts.">
+    <title>Market Insights Blog - Prestige Properties</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                        <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="contact.html#contact-form" class="btn btn-primary">Schedule Viewing</a>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&q=80');">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-title">Market Insights & News</h1>
+                <p class="page-subtitle">Expert Analysis of Luxury Real Estate Trends</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Blog</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Filter Section -->
+    <section class="blog-section section-padding">
+        <div class="container">
+            <!-- Search and Filter -->
+            <div class="blog-filter-bar reveal">
+                <div class="blog-search">
+                    <input type="text" id="blogSearch" placeholder="Search articles...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="blog-category-filter">
+                    <label>Filter by Category:</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="market-trends">Market Trends</option>
+                        <option value="investment">Investment Tips</option>
+                        <option value="lifestyle">Luxury Lifestyle</option>
+                        <option value="guides">Buyer Guides</option>
+                        <option value="news">Company News</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Results Count -->
+            <div class="blog-results-count">
+                <p id="blogResultsCount">Showing <strong>9</strong> articles</p>
+            </div>
+            
+            <!-- Blog Grid -->
+            <div class="blog-grid" id="blogGrid">
+                
+                <!-- Blog Post 1 -->
+                <article class="blog-card reveal" data-category="market-trends" data-keywords="luxury real estate market trends 2025 investment property values" data-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="Market Trends">
+                        <div class="blog-category-badge">Market Trends</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> November 25, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Michael Harrison</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Luxury Real Estate Market Trends for 2025</a></h3>
+                        <p class="blog-excerpt">Discover the key trends shaping the luxury property market in 2025, from smart home integration to sustainable architecture and shifting buyer preferences.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 2 -->
+                <article class="blog-card reveal" data-category="investment" data-keywords="investment tips real estate portfolio diversification luxury properties roi" data-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80" alt="Investment Guide">
+                        <div class="blog-category-badge">Investment Tips</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> November 20, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Alexander Chen</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Top 5 Investment Strategies for Luxury Properties</a></h3>
+                        <p class="blog-excerpt">Learn proven strategies for building a profitable luxury real estate portfolio, including location analysis, market timing, and value-add opportunities.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 3 -->
+                <article class="blog-card reveal" data-category="lifestyle" data-keywords="luxury lifestyle waterfront living coastal properties beach homes oceanfront" data-delay="300">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Waterfront Living">
+                        <div class="blog-category-badge">Luxury Lifestyle</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> November 15, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Victoria Sterling</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">The Allure of Waterfront Living: A Complete Guide</a></h3>
+                        <p class="blog-excerpt">Explore the benefits and considerations of owning a waterfront property, from stunning views to unique maintenance requirements and investment potential.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 4 -->
+                <article class="blog-card reveal" data-category="guides" data-keywords="buyer guide first time luxury home purchase tips checklist" data-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="Buyer Guide">
+                        <div class="blog-category-badge">Buyer Guides</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> November 10, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Michael Harrison</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">First-Time Luxury Home Buyer's Checklist</a></h3>
+                        <p class="blog-excerpt">A comprehensive guide for first-time luxury property buyers, covering everything from financing options to due diligence and closing procedures.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 5 -->
+                <article class="blog-card reveal" data-category="market-trends" data-keywords="beverly hills real estate market analysis property values trends" data-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" alt="Beverly Hills Market">
+                        <div class="blog-category-badge">Market Trends</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> November 5, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Victoria Sterling</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Beverly Hills Real Estate: Market Analysis 2025</a></h3>
+                        <p class="blog-excerpt">An in-depth analysis of the Beverly Hills luxury market, including price trends, inventory levels, and predictions for the coming year.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 6 -->
+                <article class="blog-card reveal" data-category="lifestyle" data-keywords="smart home technology luxury automation integration modern living" data-delay="300">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80" alt="Smart Homes">
+                        <div class="blog-category-badge">Luxury Lifestyle</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> October 30, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Alexander Chen</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Smart Home Technology in Luxury Properties</a></h3>
+                        <p class="blog-excerpt">Discover how cutting-edge smart home technology is transforming luxury living, from AI-powered climate control to advanced security systems.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 7 -->
+                <article class="blog-card reveal" data-category="investment" data-keywords="tax benefits luxury real estate investment deductions strategies" data-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80" alt="Tax Benefits">
+                        <div class="blog-category-badge">Investment Tips</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> October 25, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Alexander Chen</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Tax Benefits of Luxury Real Estate Investment</a></h3>
+                        <p class="blog-excerpt">Understanding the tax advantages of luxury property investment, including depreciation, 1031 exchanges, and strategic deduction opportunities.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 8 -->
+                <article class="blog-card reveal" data-category="guides" data-keywords="selling luxury home guide tips staging marketing high-end properties" data-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Selling Guide">
+                        <div class="blog-category-badge">Buyer Guides</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> October 20, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Victoria Sterling</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">How to Sell Your Luxury Home for Top Dollar</a></h3>
+                        <p class="blog-excerpt">Expert strategies for maximizing your luxury property's value, from professional staging to targeted marketing and strategic pricing.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 9 -->
+                <article class="blog-card reveal" data-category="news" data-keywords="prestige properties company news awards recognition luxury real estate agency" data-delay="300">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1552581234-26160f608093?w=800&q=80" alt="Company News">
+                        <div class="blog-category-badge">Company News</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> October 15, 2025</span>
+                            <span class="blog-author"><i class="far fa-user"></i> Michael Harrison</span>
+                        </div>
+                        <h3 class="blog-title"><a href="blog-single.html">Prestige Properties Wins Top Luxury Agency Award</a></h3>
+                        <p class="blog-excerpt">We're proud to announce our recognition as the Top Luxury Real Estate Agency for the third consecutive year, celebrating excellence in service.</p>
+                        <a href="blog-single.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+            </div>
+            
+            <!-- No Results Message -->
+            <div class="no-results" id="blogNoResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No Articles Found</h3>
+                <p>Try adjusting your search or filter criteria.</p>
+                <button id="resetBlogFilter" class="btn btn-primary">Reset Filters</button>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination" id="blogPagination">
+                <button class="page-btn disabled"><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section section-padding bg-dark">
+        <div class="container">
+            <div class="newsletter-content reveal">
+                <div class="newsletter-text">
+                    <h2>Subscribe to Market Insights</h2>
+                    <p>Get exclusive luxury real estate updates delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                            <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                        </div>
+                        <p class="footer-description">Your trusted partner in luxury real estate. Connecting discerning buyers with exceptional properties since 1995.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Luxury Listings</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="blog.html">Market Insights</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Property Types</h3>
+                        <ul class="footer-links">
+                            <li><a href="listings.html">Luxury Villas</a></li>
+                            <li><a href="listings.html">Penthouses</a></li>
+                            <li><a href="listings.html">Private Estates</a></li>
+                            <li><a href="listings.html">Mansions</a></li>
+                            <li><a href="listings.html">Waterfront Properties</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, Beverly Hills, CA 90210</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> info@prestigeproperties.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Sat: 9AM - 7PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2025 Prestige Properties. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

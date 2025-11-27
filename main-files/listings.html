@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our exclusive collection of luxury properties. Filter by price, location, bedrooms, and property type.">
+    <title>Luxury Property Listings - Prestige Properties</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                        <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="listings.html" class="active">Listings</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="contact.html#contact-form" class="btn btn-primary">Schedule Viewing</a>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80');">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1 class="page-title">Luxury Property Listings</h1>
+                <p class="page-subtitle">Discover Your Perfect Estate</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Listings</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Filter Section -->
+    <section class="listings-filter-section section-padding">
+        <div class="container">
+            <!-- Advanced Filter Panel -->
+            <div class="advanced-filter-panel">
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="filterSearch">Keyword Search</label>
+                        <input type="text" id="filterSearch" placeholder="Search by location, features...">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filterType">Property Type</label>
+                        <select id="filterType">
+                            <option value="all">All Types</option>
+                            <option value="villa">Villa</option>
+                            <option value="penthouse">Penthouse</option>
+                            <option value="estate">Estate</option>
+                            <option value="mansion">Mansion</option>
+                            <option value="condo">Luxury Condo</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filterPrice">Price Range</label>
+                        <select id="filterPrice">
+                            <option value="all">All Prices</option>
+                            <option value="0-1000000">Under $1M</option>
+                            <option value="1000000-2000000">$1M - $2M</option>
+                            <option value="2000000-3000000">$2M - $3M</option>
+                            <option value="3000000-5000000">$3M - $5M</option>
+                            <option value="5000000-10000000">$5M - $10M</option>
+                            <option value="10000000-999999999">$10M+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filterBedrooms">Bedrooms</label>
+                        <select id="filterBedrooms">
+                            <option value="all">Any</option>
+                            <option value="2">2+</option>
+                            <option value="3">3+</option>
+                            <option value="4">4+</option>
+                            <option value="5">5+</option>
+                            <option value="6">6+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <button id="applyFilter" class="btn btn-primary">Apply Filters</button>
+                        <button id="resetFilter" class="btn btn-outline">Reset</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Results Summary -->
+            <div class="results-summary">
+                <p id="resultsCount">Showing <strong>12</strong> properties</p>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid"><i class="fas fa-th-large"></i></button>
+                    <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+            
+            <!-- Listings Grid -->
+            <div class="listings-grid" id="listingsGrid">
+                
+                <!-- Property 1 -->
+                <div class="property-card" 
+                     data-type="villa" 
+                     data-price="2850000" 
+                     data-bedrooms="5"
+                     data-keywords="beverly hills california modern contemporary hillside pool">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" alt="Modern Villa">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$2,850,000</div>
+                        <h3 class="property-title">Contemporary Hillside Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Beverly Hills, California</p>
+                        <p class="property-description">Stunning modern architecture with panoramic city views, infinity pool, and smart home technology.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 6,500 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="property-card" 
+                     data-type="penthouse" 
+                     data-price="4200000" 
+                     data-bedrooms="4"
+                     data-keywords="manhattan new york skyline luxury modern downtown">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Luxury Penthouse">
+                        <div class="property-badge new">New</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$4,200,000</div>
+                        <h3 class="property-title">Skyline Luxury Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Manhattan, New York</p>
+                        <p class="property-description">Breathtaking Manhattan skyline views from every room. Premium finishes and private rooftop terrace.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 5,200 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="property-card" 
+                     data-type="estate" 
+                     data-price="7950000" 
+                     data-bedrooms="7"
+                     data-keywords="malibu california oceanfront beach waterfront private">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Waterfront Estate">
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$7,950,000</div>
+                        <h3 class="property-title">Oceanfront Private Estate</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Malibu, California</p>
+                        <p class="property-description">Direct beach access, private dock, wine cellar, home theater, and guest house on 2 acres.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 7 Beds</span>
+                            <span><i class="fas fa-bath"></i> 8 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 12,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 4 -->
+                <div class="property-card" 
+                     data-type="mansion" 
+                     data-price="5600000" 
+                     data-bedrooms="6"
+                     data-keywords="greenwich connecticut georgian colonial historic elegant">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Georgian Mansion">
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$5,600,000</div>
+                        <h3 class="property-title">Grand Georgian Mansion</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Greenwich, Connecticut</p>
+                        <p class="property-description">Timeless elegance on 5 acres with formal gardens, tennis court, and pool house.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
+                            <span><i class="fas fa-bath"></i> 7 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 9,800 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 5 -->
+                <div class="property-card" 
+                     data-type="villa" 
+                     data-price="3450000" 
+                     data-bedrooms="5"
+                     data-keywords="palm beach florida mediterranean coastal pool tropical">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Mediterranean Villa">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$3,450,000</div>
+                        <h3 class="property-title">Mediterranean Paradise Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Palm Beach, Florida</p>
+                        <p class="property-description">Coastal elegance with resort-style pool, outdoor kitchen, and lush tropical landscaping.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 6 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 7,200 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 6 -->
+                <div class="property-card" 
+                     data-type="penthouse" 
+                     data-price="3900000" 
+                     data-bedrooms="3"
+                     data-keywords="miami florida downtown executive modern bay views">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80" alt="Downtown Penthouse">
+                        <div class="property-badge new">New</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$3,900,000</div>
+                        <h3 class="property-title">Downtown Executive Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Miami, Florida</p>
+                        <p class="property-description">Ultra-modern design with floor-to-ceiling windows, private elevator, and bay views.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 4,800 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 7 -->
+                <div class="property-card" 
+                     data-type="estate" 
+                     data-price="12500000" 
+                     data-bedrooms="8"
+                     data-keywords="aspen colorado mountain ski luxury resort">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&q=80" alt="Mountain Estate">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$12,500,000</div>
+                        <h3 class="property-title">Alpine Ski-In Ski-Out Estate</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Aspen, Colorado</p>
+                        <p class="property-description">Ultimate mountain retreat with private ski access, heated driveway, and panoramic views.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 8 Beds</span>
+                            <span><i class="fas fa-bath"></i> 10 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 15,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 8 -->
+                <div class="property-card" 
+                     data-type="condo" 
+                     data-price="1850000" 
+                     data-bedrooms="2"
+                     data-keywords="san francisco california bay area tech modern">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80" alt="Luxury Condo">
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$1,850,000</div>
+                        <h3 class="property-title">High-Rise Luxury Condo</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> San Francisco, California</p>
+                        <p class="property-description">Premium finishes, concierge service, rooftop amenities, and stunning bay views.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 2,400 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 9 -->
+                <div class="property-card" 
+                     data-type="villa" 
+                     data-price="4750000" 
+                     data-bedrooms="6"
+                     data-keywords="scottsdale arizona desert contemporary golf course">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80" alt="Desert Villa">
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$4,750,000</div>
+                        <h3 class="property-title">Desert Contemporary Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Scottsdale, Arizona</p>
+                        <p class="property-description">Architectural masterpiece on golf course with infinity pool and mountain views.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 6 Beds</span>
+                            <span><i class="fas fa-bath"></i> 7 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 8,200 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 10 -->
+                <div class="property-card" 
+                     data-type="mansion" 
+                     data-price="9200000" 
+                     data-bedrooms="7"
+                     data-keywords="newport rhode island waterfront historic colonial">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80" alt="Waterfront Mansion">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$9,200,000</div>
+                        <h3 class="property-title">Historic Waterfront Mansion</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Newport, Rhode Island</p>
+                        <p class="property-description">Restored historic estate with deep water dock, carriage house, and ocean views.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 7 Beds</span>
+                            <span><i class="fas fa-bath"></i> 9 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 13,500 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 11 -->
+                <div class="property-card" 
+                     data-type="penthouse" 
+                     data-price="6800000" 
+                     data-bedrooms="4"
+                     data-keywords="chicago illinois downtown lake michigan skyline">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80" alt="Lakefront Penthouse">
+                        <div class="property-badge new">New</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$6,800,000</div>
+                        <h3 class="property-title">Lakefront Tower Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Chicago, Illinois</p>
+                        <p class="property-description">Full-floor residence with 360-degree views of Lake Michigan and city skyline.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 7,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 12 -->
+                <div class="property-card" 
+                     data-type="estate" 
+                     data-price="15750000" 
+                     data-bedrooms="9"
+                     data-keywords="napa california wine country vineyard estate">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" alt="Vineyard Estate">
+                        <div class="property-badge">Featured</div>
+                        <div class="property-overlay">
+                            <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">$15,750,000</div>
+                        <h3 class="property-title">Napa Valley Vineyard Estate</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Napa, California</p>
+                        <p class="property-description">50-acre producing vineyard with winery, tasting room, and Tuscan-inspired villa.</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 9 Beds</span>
+                            <span><i class="fas fa-bath"></i> 11 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 18,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No Properties Found</h3>
+                <p>Try adjusting your search criteria or browse all available properties.</p>
+                <button id="resetFromNoResults" class="btn btn-primary">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                            <span class="logo-text">Prestige<span class="gold">Properties</span></span>
+                        </div>
+                        <p class="footer-description">Your trusted partner in luxury real estate. Connecting discerning buyers with exceptional properties since 1995.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Luxury Listings</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="blog.html">Market Insights</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Property Types</h3>
+                        <ul class="footer-links">
+                            <li><a href="listings.html">Luxury Villas</a></li>
+                            <li><a href="listings.html">Penthouses</a></li>
+                            <li><a href="listings.html">Private Estates</a></li>
+                            <li><a href="listings.html">Mansions</a></li>
+                            <li><a href="listings.html">Waterfront Properties</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3 class="footer-title">Contact Info</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, Beverly Hills, CA 90210</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-envelope"></i> info@prestigeproperties.com</li>
+                            <li><i class="fas fa-clock"></i> Mon - Sat: 9AM - 7PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2025 Prestige Properties. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
